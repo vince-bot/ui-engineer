@@ -38,13 +38,15 @@ function App() {
 
           <div className="absolute flex flex-col left-7 h-full items-center justify-center z-10">
             <div className="flex flex-col text-white">
-              <span className="text-4xl lg:text-10xl font-semibold ">
+              <span className="text-4xl lg:text-10xl h-6xl:text-[110px] font-semibold">
                 Ready to
               </span>
-              <span className="text-4xl lg:text-10xl -mt-5 font-semibold ">
+
+              <span className="text-4xl lg:text-10xl h-6xl:text-[110px] -mt-5 font-semibold">
                 own a car?
               </span>
-              <p className="pt-2 text-lg lg:text-4xl">
+
+              <p className="pt-2 text-lg lg:text-4xl h-6xl:text-[40px]">
                 Your Ride, Your Savings
               </p>
             </div>
@@ -60,14 +62,15 @@ function App() {
       </section>
       <section>
         <div className="py-[150px] px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-14">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-[6.5rem] gap-y-14">
             {filteredCarData.map((item, index) => (
-              <div key={index} className="flex flex-col justify-center ">
+              <div key={index} className="flex flex-col justify-center text-center">
                 <CustomIcon 
                   iconType="car"
                   fill={item.hex} 
+                  className="w-full lg:w-[448px] lg:h-[147px] xl:w-full text-center"
                 />
-                <span className="font-bold text-black text-5xl text-center">
+                <span className="font-bold text-black text-[3rem] text-center">
                   {item.name}
                 </span>
                 <div className="flex justify-center">
@@ -85,13 +88,13 @@ function App() {
         </div>
       </section>
       <section>
-        <div className="bg-deep-teal text-lime-green px-5 py-10 flex flex-col">
+        <div className="bg-deep-teal text-lime-green px-8 py-10 flex flex-col">
           <div className="flex justify-between items-center">
             <span className="text-4xl">Vince Quinaging</span> 
              <img
               src={logo}
               alt="Sesimi Logo"
-              className="w-auto h-full object-cover inset-0 max-h-16 "
+              className="w-auto h-full object-cover inset-0 max-h-16"
             />
           </div>
           <p className="text-xl mt-10 leading-6 hidden h-6xl:block">

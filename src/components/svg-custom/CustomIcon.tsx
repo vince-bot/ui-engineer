@@ -1,17 +1,19 @@
 type CustomIconProps = {
-  iconType: "car" | "twitter"; // add all allowed icon types
-  fill?: string; // optional, defaults to "currentColor"
+  iconType: "car" | "twitter"; 
+  fill?: string; 
+  className?: string;
+  width?: string;
+  height?: string;
 };
 
-const CustomIcon: React.FC<CustomIconProps> = ({ iconType, fill = "currentColor" }) => {
+const CustomIcon: React.FC<CustomIconProps> = ({ iconType, className, fill = "currentColor" }) => {
   
   let svgContent;
 
   if (iconType === "car") {
     svgContent = (
       <svg
-      width="448"
-      height="147"
+      className={className}
       viewBox="0 0 448 147"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
